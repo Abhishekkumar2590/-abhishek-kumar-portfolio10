@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "dist/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/assets/(.*)",
+      "destination": "/dist/assets/$1"
+    },
+    {
+      "source": "/abhishek-kumar-resume.pdf",
+      "destination": "/dist/abhishek-kumar-resume.pdf"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/dist/robots.txt"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/dist/index.html"
+    }
+  ]
+}

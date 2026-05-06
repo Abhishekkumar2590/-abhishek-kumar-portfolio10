@@ -1,0 +1,8 @@
+node_modules
+portflio-websites
+.git
+.gitignore
+README.md
+TODO.md
+.DS_Store
+*.log
